@@ -15,11 +15,11 @@
 ![](http://a3.mzstatic.com/us/r30/Purple5/v4/53/4f/77/534f7770-3bbe-f0ec-cde2-6b1a296bb781/screen322x572.jpeg)
 
 ###Pros
-* 
-* 
-*
+* Funny
+* Good for current generation
+* More than just the weather
 
 ###Cons
 * Swearing
-*
-*
+* Always the same option
+* Stops being funny after you've seen it a few times
